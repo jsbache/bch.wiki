@@ -27,7 +27,7 @@ The following policy should be adopted when using shared pointers:
 
 One way of thinking of this, is to view a shared_ptr as a combination of an instance and its memory management structure. You only need to pass the entire information when the callee needs to perform operations that affect the memory management information. If the callee only needs to access the instance, then only the instance should be passed. This is an example of maximizing usage by declaring a minimal interface.
 
-Example of how to property use shared_ptr's when calling methods. 
+Example of how to properly use shared_ptr's when calling methods. 
     typedef int MyObject;
 
     void Foo(MyObject& object) {
