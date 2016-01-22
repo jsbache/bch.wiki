@@ -162,4 +162,3 @@ More commonly the up-cast of the pointer happens previously as in the following 
     b.reset();
 
 In this example only the destructor of A is invoked, although the last shared pointer to be released is of type "B*". Again, this is because we assigned an instance of type "A*" in the first constructor.
-Welcome to the bch wiki!
