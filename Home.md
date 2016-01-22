@@ -44,7 +44,9 @@ Example of how to properly use shared_ptr's when calling methods.
       Bar(instance);
     }
 
-When calling Bar, we want to use a const shared_ptr rather than a straight shared_ptr because we want to ensure that the called function does not release the pointer. Comparisons.
+When calling Bar, we want to use a const shared_ptr rather than a straight shared_ptr because we want to ensure that the called function does not release the pointer.
+
+## Comparisons
 If we compare usage of std::shared_ptr with shared_ptr_nc, we see that std::shared_ptr performs worse as the concurrency increases.
 
 For 1 thread we have: 
